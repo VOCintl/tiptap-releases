@@ -1,0 +1,3 @@
+# GitHub's "Sponsor" button on the repository page. vocintl.com/tip forwards to the payment page, so the link here
+# never has to change when that does.
+custom: ["https://vocintl.com/tip"]
